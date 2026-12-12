@@ -48,7 +48,7 @@
   DNI; 
       <p align="center">  
         minors +
-  pro-contact paraphilias. Other than that i block freely. 
+  pro-contact/neutral paraphilias. Other than that i block freely. 
   <p align="center">     
     <p align="center">
 <![image](https://github.com/CactusEggs/CactusEggs/assets/172105020/1a069d6f-cde9-4d72-bce9-0756906e1d27)" 
