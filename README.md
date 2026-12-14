@@ -53,4 +53,4 @@
     <p align="center">
 <![image](https://github.com/CactusEggs/CactusEggs/assets/172105020/1a069d6f-cde9-4d72-bce9-0756906e1d27)" 
 
-![image](https://pbs.twimg.com/media/HYfIy3BWMAAZraK?format=jpg&name=small)
+![image](https://64.media.tumblr.com/788281566c38dc4dfc6823968cd6e765/cee6499a6d6f3665-e4/s2048x3072/8c0515b962315c3de5fb0fc5f9ba6f9da9baaba4.gifv)
